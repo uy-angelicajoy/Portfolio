@@ -10,7 +10,14 @@
         <title>Angelica</title>
     </head>
     <body>
-        <!-- Header/Navigation -->
+        <div class="scroll-progress">
+            <div class="scroll-progress__bar"></div>
+        </div>
+        <div class="page-loader">
+            <div class="page-loader__content">
+                <div class="loader-spinner"></div>
+            </div>
+        </div>
         <header>
             <a href="#" class="logo">Angelica.</a>
             <nav>
@@ -25,38 +32,39 @@
                 <span></span>
             </div>
         </header>
-
-        <!-- Hero Section -->
         <section id="home" class="hero">
+            <div class="floating-shapes">
+                <div class="floating-shape floating-shape--1"></div>
+                <div class="floating-shape floating-shape--2"></div>
+                <div class="floating-shape floating-shape--3"></div>
+            </div>
             <div class="hero-content">
-                <h1>Hi, I'm <span>Angelica Joy Uy</span></h1>
+                <h1 class="hero-title">Hi, I'm <span>Angelica Joy Uy</span></h1>
                 <p class="hero-subtitle">Web Developer/Frontend Developer</p>
                 <div class="hero-buttons">
                     <a href="#contact" class="btn btn-primary">Get In Touch</a>
                     <a
                         href="assets/Angelica_Joy_Uy.pdf"
                         download
-                        class="btn btn-secondary"
-                        >Download CV</a
-                    >
+                        class="btn btn-secondary">
+                        Download CV
+                    </a>
                 </div>
                 <div class="social-icons">
                     <a
                         href="https://www.linkedin.com/in/angelica-joy-uy-a789723a2/"
-                        target="_blank"
-                        ><i class="fab fa-linkedin-in"></i
-                    ></a>
-                    <a href="https://github.com/uy-angelicajoy" target="_blank"
-                        ><i class="fab fa-github"></i
-                    ></a>
+                        target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/uy-angelicajoy" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
                 </div>
             </div>
             <div class="hero-image">
                 <img src="assets/profile.JPEG" alt="Angelica Joy Uy" />
             </div>
         </section>
-
-        <!-- projects Section -->
         <section id="projects" class="projects">
             <div class="section-header">
                 <h2>Featured Projects</h2>
@@ -65,7 +73,6 @@
                 <button class="carousel-btn prev-btn" aria-label="Previous project">
                     <i class="fas fa-chevron-left"></i>
                 </button>
-                
                 <div class="projects-carousel">
                     <div class="projects-item active">
                         <div class="projects-image">
@@ -190,9 +197,6 @@
                                             <span class="tech-tag">Vue.js</span>
                                             <span class="tech-tag">TypeScript</span>
                                             <span class="tech-tag">Chart.js</span>
-                                            <span class="tech-tag"
-                                                >Tailwind CSS</span
-                                            >
                                             <span class="tech-tag">Firebase</span>
                                         </div>
                                     </div>
@@ -234,9 +238,6 @@
                                             <span class="tech-tag">Vue.js</span>
                                             <span class="tech-tag">TypeScript</span>
                                             <span class="tech-tag">Chart.js</span>
-                                            <span class="tech-tag"
-                                                >Tailwind CSS</span
-                                            >
                                             <span class="tech-tag">Firebase</span>
                                         </div>
                                     </div>
@@ -248,12 +249,10 @@
                         </div>
                     </div>
                 </div>
-
                 <button class="carousel-btn next-btn" aria-label="Next project">
                     <i class="fas fa-chevron-right"></i>
                 </button>
             </div>
-            
             <div class="carousel-indicators">
                 <span class="indicator active" data-slide="0"></span>
                 <span class="indicator" data-slide="1"></span>
@@ -261,8 +260,6 @@
                 <span class="indicator" data-slide="3"></span>
             </div>
         </section>
-
-        <!-- About Section -->
         <section id="about" class="about">
             <div class="section-header">
                 <h2>About Me</h2>
@@ -324,8 +321,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- Contact Section -->
         <section id="contact" class="contact">
             <div class="section-header">
                 <h2>Let's Work Together</h2>
@@ -368,6 +363,9 @@
                 </form>
             </div>
         </section>
+        <button class="back-to-top" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
         <script src="scripts.js"></script>
     </body>
 </html>
