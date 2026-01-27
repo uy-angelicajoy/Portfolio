@@ -1,3 +1,54 @@
+// Page Loader
+window.addEventListener("load", () => {
+    const loader = document.querySelector(".page-loader");
+    if (loader) {
+        setTimeout(() => {
+            loader.classList.add("fade-out");
+        }, 500);
+    }
+});
+
+// Scroll Progress Indicator
+const scrollProgress = document.querySelector(".scroll-progress__bar");
+const header = document.querySelector("header");
+const backToTop = document.querySelector(".back-to-top");
+
+window.addEventListener("scroll", () => {
+    if (scrollProgress) {
+        const windowHeight =
+            document.documentElement.scrollHeight -
+            document.documentElement.clientHeight;
+        const scrolled = (window.pageYOffset / windowHeight) * 100;
+        scrollProgress.style.width = scrolled + "%";
+    }
+
+    if (header) {
+        if (window.pageYOffset > 50) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    }
+
+    if (backToTop) {
+        if (window.pageYOffset > 500) {
+            backToTop.classList.add("back-to-top--visible");
+        } else {
+            backToTop.classList.remove("back-to-top--visible");
+        }
+    }
+});
+
+// Back to Top functionality
+if (backToTop) {
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth",
+        });
+    });
+}
+
 // Mobile Menu Toggle
 const hamburger = document.querySelector(".hamburger");
 const nav = document.querySelector("nav");
@@ -13,7 +64,6 @@ if (hamburger && nav) {
 // Handle nav link clicks
 navLinks.forEach((link) => {
     link.addEventListener("click", (e) => {
-        // Close mobile menu
         if (nav) {
             nav.classList.remove("active");
         }
@@ -74,7 +124,7 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     });
 });
 
-// Contact Form Handling
+// Enhanced Intersection Observer for project animations
 const contactForm = document.querySelector(".contact-form");
 if (contactForm) {
     contactForm.addEventListener("submit", (e) => {
@@ -111,7 +161,6 @@ let currentSlide = 0;
 const totalSlides = carouselItems.length;
 
 function showSlide(index) {
-    // Remove active class from all items
     carouselItems.forEach((item, i) => {
         item.classList.remove("active", "prev");
 
@@ -122,7 +171,6 @@ function showSlide(index) {
         }
     });
 
-    // Update indicators
     indicators.forEach((indicator, i) => {
         indicator.classList.toggle("active", i === index);
     });
