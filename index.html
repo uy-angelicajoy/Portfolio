@@ -3,33 +3,371 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
         <link rel="stylesheet" href="styles.css" />
         <title>Angelica</title>
     </head>
     <body>
+        <!-- Header/Navigation -->
         <header>
-            <a href="#" class="logo">Angelica</a>
-
+            <a href="#" class="logo">Angelica.</a>
             <nav>
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Portfolio</a>
-                <a href="#contact">Contact</a>
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
             </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </header>
-        <section class="home">
-            <div class="home-img">
-                <img src="assets/profile.jpg" alt="Angelica's Photo" />
-            </div>
-            <div class="home-content">
-                <h1>Hello, I'm <span>Angelica Joy Uy</span></h1>
-                <h3 class="typing-text">I'm a <span class="typing"></span></h3>
-                <p>Welcome to my personal portfolio website. I am passionate about web development and design.</p>
-                <div class="social-icons">
-                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="#"><i class="fab fa-github"></i></a>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm <span>Angelica Joy Uy</span></h1>
+                <p class="hero-subtitle">Web Developer/Frontend Developer</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a
+                        href="assets/Angelica_Joy_Uy.pdf"
+                        download
+                        class="btn btn-secondary"
+                        >Download CV</a
+                    >
                 </div>
-                <a href="#" class="btn">Hire me</a>
+                <div class="social-icons">
+                    <a
+                        href="https://www.linkedin.com/in/angelica-joy-uy-a789723a2/"
+                        target="_blank"
+                        ><i class="fab fa-linkedin-in"></i
+                    ></a>
+                    <a href="https://github.com/uy-angelicajoy" target="_blank"
+                        ><i class="fab fa-github"></i
+                    ></a>
+                </div>
             </div>
+            <div class="hero-image">
+                <img src="assets/profile.JPEG" alt="Angelica Joy Uy" />
+            </div>
+        </section>
+
+        <!-- projects Section -->
+        <section id="projects" class="projects">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+            </div>
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn" aria-label="Previous project">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="projects-carousel">
+                    <div class="projects-item active">
+                        <div class="projects-image">
+                            <img src="assets/cefrs.png" alt="Project 1" />
+                            <div class="projects-overlay">
+                                <div class="overlay-content">
+                                    <h3>
+                                        Campus Equipment and Facility Reservation
+                                        System (CEFRS)
+                                    </h3>
+                                    <span class="role-badge">
+                                        Tech Lead and UI/UX Developer
+                                    </span>
+                                    <p class="project-description">
+                                        A web application that digitizes academic
+                                        resource management with real-time
+                                        scheduling, automated notifications, and
+                                        conflict-free allocation.
+                                    </p>
+                                    <div class="key-highlights">
+                                        <h4>Key Highlights</h4>
+                                        <ul>
+                                            <li>Secure Authentication</li>
+                                            <li>Advanced Reservation Logic</li>
+                                            <li>Modern UI/UX</li>
+                                            <li>Instant Notifications</li>
+                                        </ul>
+                                    </div>
+                                    <div class="tech-stack">
+                                        <h4>Technology Stack</h4>
+                                        <div class="tech-tags">
+                                            <span class="tech-tag">ANGULAR</span>
+                                            <span class="tech-tag">SCSS</span>
+                                            <span class="tech-tag">
+                                                Java + Spring Boot
+                                            </span>
+                                            <span class="tech-tag">Node.js</span>
+                                            <span class="tech-tag">MySQL</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projects-info">
+                            <h3>
+                                Campus Equipment and Facility Reservation System
+                            </h3>
+                        </div>
+                    </div>
+                    <div class="projects-item">
+                        <div class="projects-image">
+                            <img src="assets/dragonvault.png" alt="Project 2" />
+                            <div class="projects-overlay">
+                                <div class="overlay-content">
+                                    <h3>DragonVault</h3>
+                                    <span class="role-badge">
+                                        Project Manager and UI/UX Developer
+                                    </span>
+                                    <p class="project-description">
+                                        The system connects multiple banks to an SMS
+                                        gateway, delivering real-time alerts for
+                                        fund transfer transactions
+                                    </p>
+                                    <div class="key-highlights">
+                                        <h4>Key Highlights</h4>
+                                        <ul>
+                                            <li>
+                                                Real-time SMS-style notifications
+                                            </li>
+                                            <li>Integration with multiple banks</li>
+                                            <li>User Roles</li>
+                                            <li>Web Interface</li>
+                                        </ul>
+                                    </div>
+                                    <div class="tech-stack">
+                                        <h4>Technology Stack</h4>
+                                        <div class="tech-tags">
+                                            <span class="tech-tag">HTML</span>
+                                            <span class="tech-tag">CSS</span>
+                                            <span class="tech-tag">JavaScript</span>
+                                            <span class="tech-tag">PHP</span>
+                                            <span class="tech-tag">MySQL</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projects-info">
+                            <h3>DragonVault</h3>
+                        </div>
+                    </div>
+                    <div class="projects-item">
+                        <div class="projects-image">
+                            <img src="assets/nlcom.png" alt="Project 3" />
+                            <div class="projects-overlay">
+                                <div class="overlay-content">
+                                    <h3>
+                                        NLCOM - Inventory Management System(IMS)
+                                    </h3>
+                                    <span class="role-badge"
+                                        >FRONTEND DEVELOPER & UX RESEARCHER</span
+                                    >
+                                    <p class="project-description">
+                                        User-friendly dashboard for a SaaS
+                                        application with data visualization and
+                                        analytics. Features real-time updates,
+                                        interactive charts, and comprehensive user
+                                        management.
+                                    </p>
+                                    <div class="key-highlights">
+                                        <h4>Key Highlights</h4>
+                                        <ul>
+                                            <li>Data visualization</li>
+                                            <li>Real-time updates</li>
+                                            <li>User management</li>
+                                            <li>Analytics integration</li>
+                                        </ul>
+                                    </div>
+                                    <div class="tech-stack">
+                                        <h4>Technology Stack</h4>
+                                        <div class="tech-tags">
+                                            <span class="tech-tag">Vue.js</span>
+                                            <span class="tech-tag">TypeScript</span>
+                                            <span class="tech-tag">Chart.js</span>
+                                            <span class="tech-tag"
+                                                >Tailwind CSS</span
+                                            >
+                                            <span class="tech-tag">Firebase</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projects-info">
+                            <h3>NLCOM - Inventory Management System(IMS)</h3>
+                        </div>
+                    </div>
+                    <div class="projects-item">
+                        <div class="projects-image">
+                            <img src="assets/tbcph.png" alt="Project 4" />
+                            <div class="projects-overlay">
+                                <div class="overlay-content">
+                                    <h3>TBCPH - Inquiry Management System (IMS)</h3>
+                                    <span class="role-badge"
+                                        >FRONTEND DEVELOPER & UX RESEARCHER</span
+                                    >
+                                    <p class="project-description"></p>
+                                        User-friendly dashboard for a SaaS
+                                        application with data visualization and
+                                        analytics. Features real-time updates,
+                                        interactive charts, and comprehensive user
+                                        management.
+                                    </p>
+                                    <div class="key-highlights">
+                                        <h4>Key Highlights</h4>
+                                        <ul>
+                                            <li>Data visualization</li>
+                                            <li>Real-time updates</li>
+                                            <li>User management</li>
+                                            <li>Analytics integration</li>
+                                        </ul>
+                                    </div>
+                                    <div class="tech-stack">
+                                        <h4>Technology Stack</h4>
+                                        <div class="tech-tags">
+                                            <span class="tech-tag">Vue.js</span>
+                                            <span class="tech-tag">TypeScript</span>
+                                            <span class="tech-tag">Chart.js</span>
+                                            <span class="tech-tag"
+                                                >Tailwind CSS</span
+                                            >
+                                            <span class="tech-tag">Firebase</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projects-info">
+                            <h3>TBCPH - Inquiry Management System (IMS)</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next-btn" aria-label="Next project">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="carousel-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>
+                    I am a graduating student at Polytechnic University of the
+                    Philippines - Taguig Campus, aspiring to become a Web
+                    Developer or UI/UX Developer.
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-journey">
+                    <h3>My Journey</h3>
+                    <p>
+                        My journey into web development began in Junior High
+                        School during the pandemic. I became fascinated by how
+                        code could transform a blank screen into an interactive
+                        experience, leading me to build my first projects during
+                        a time when the digital world felt more important than
+                        ever.
+                    </p>
+                    <p>
+                        Throughout my college career, I have refined this
+                        interest into a professional pursuit. I’ve focused on
+                        mastering the synergy between intuitive frontend design.
+                        Every project has been an opportunity to deepen my
+                        understanding of how modern web applications function
+                        from the database to the browser.
+                    </p>
+                    <p>
+                        While I am constantly evolving as a developer, I am
+                        driven by a determination to stay at the forefront of
+                        web technologies. I am eager to apply my skills to build
+                        fast, accessible, and impactful web solutions that
+                        provide seamless experiences for users.
+                    </p>
+                </div>
+                <div class="about-skills">
+                    <div class="skills-section">
+                        <h3>Frontend</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">SASS/SCSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Angular</span>
+                        </div>
+                    </div>
+                    <div class="skills-section">
+                        <h3>Backend & Tools</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="section-header">
+                <h2>Let's Work Together</h2>
+                <p>Have a project in mind? Let's create something amazing</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>angelicajoyuy16@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+63 999 821 0770</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Parañaque, Metro Manila, Philipines</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <textarea
+                        placeholder="Your Message"
+                        rows="5"
+                        required></textarea>
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+        <script src="scripts.js"></script>
     </body>
 </html>
